@@ -2,16 +2,18 @@ import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:flutter_naver_map/flutter_naver_map.dart';
 import 'package:go_router/go_router.dart';
+
+// 화면들 import
 import 'screens/splash_screen.dart';
 import 'screens/login_screen.dart';
 import 'screens/signup_screen.dart';
 import 'screens/home_screen.dart';
+import 'screens/map_picker_screen.dart'; // 🟢 새로 만든 파일 import
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  // 1. 네이버 맵 초기화 (네이티브 설정이 우선이지만, Dart 레벨에서도 확실히 초기화)
-  // forceUpdate: true 옵션은 지도가 안 뜰 때 강제로 다시 로드하는 꿀팁입니다
+  // 1. 네이버 지도 초기화
   await NaverMapSdk.instance.initialize(
     clientId: 'xkdndjhu9s',
     onAuthFailed: (ex) {
@@ -35,6 +37,12 @@ final _router = GoRouter(
     GoRoute(path: '/login', builder: (context, state) => const LoginScreen()),
     GoRoute(path: '/signup', builder: (context, state) => const SignupScreen()),
     GoRoute(path: '/home', builder: (context, state) => const MainHomeScreen()),
+
+    // 🟢 [추가] 지도 선택 화면 라우트
+    GoRoute(
+        path: '/map_picker',
+        builder: (context, state) => const MapPickerScreen()
+    ),
   ],
 );
 
