@@ -2,6 +2,14 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+    <key>NMFClientId</key>
+    <string>xkdndjhu9s</string>
+
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>내 주변 운동 시설을 찾기 위해 위치 정보가 필요합니다.</string>
+    <key>NSLocationAlwaysUsageDescription</key>
+    <string>내 주변 운동 시설을 찾기 위해 위치 정보가 필요합니다.</string>
+
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>

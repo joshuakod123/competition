@@ -35,9 +35,9 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
   supabase_flutter: ^2.0.0 # Supabase 연동
-  flutter_naver_map: ^1.0.0 # 지도 (이미 세팅하셨겠지만 확인용)
+  flutter_naver_map: ^1.4.1+1 # 지도 (이미 세팅하셨겠지만 확인용)
   go_router: ^13.0.0 # 화면 이동 관리
-  phosphor_flutter: ^2.0.0 # 세련된 아이콘 패키지 (추천)
+  phosphor_flutter: ^2.0.0
 
 dev_dependencies:
   flutter_test:

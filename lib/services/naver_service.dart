@@ -3,8 +3,8 @@ import 'package:http/http.dart' as http;
 
 class NaverService {
   // 네이버 클라우드 플랫폼 Console에서 발급받은 키
-  static const String _clientId = 'YOUR_NAVER_CLIENT_ID';
-  static const String _clientSecret = 'YOUR_NAVER_CLIENT_SECRET';
+  static const String _clientId = 'xkdndjhu9s';
+  static const String _clientSecret = 'LK0NalxvhK909BRqEXalchiksIGvASNjCI76Q4tX';
 
   // 좌표(위도, 경도)를 받아서 행정동 주소(String)를 반환하는 함수
   static Future<Map<String, String>> coordToAddress(double lat, double lng) async {
